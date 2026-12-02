@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T19:05:37.639486+00:00",
+  "generated_at": "2026-12-02T04:57:36.698030+00:00",
   "meaning": "Best-effort automated reachability; not an analytical reliability score.",
   "records": [
     {
@@ -13,10 +13,10 @@
     {
       "id": "osint-framework",
       "url": "https://osintframework.com/",
-      "status": "network-error",
-      "http_code": null,
+      "status": "reachable",
+      "http_code": 200,
       "final_url": "https://osintframework.com/",
-      "note": "The read operation timed out"
+      "note": ""
     },
     {
       "id": "awesome-osint",
@@ -45,10 +45,10 @@
     {
       "id": "inteltechniques-search-tools",
       "url": "https://inteltechniques.com/tools/",
-      "status": "network-error",
-      "http_code": null,
+      "status": "reachable",
+      "http_code": 200,
       "final_url": "https://inteltechniques.com/tools/",
-      "note": "The read operation timed out"
+      "note": ""
     },
     {
       "id": "osint-combine",
@@ -269,10 +269,10 @@
     {
       "id": "crtsh",
       "url": "https://crt.sh/",
-      "status": "reachable",
-      "http_code": 200,
+      "status": "network-error",
+      "http_code": null,
       "final_url": "https://crt.sh/",
-      "note": ""
+      "note": "The read operation timed out"
     },
     {
       "id": "censys",
@@ -293,10 +293,10 @@
     {
       "id": "netlas",
       "url": "https://netlas.io/",
-      "status": "network-error",
-      "http_code": null,
+      "status": "reachable",
+      "http_code": 200,
       "final_url": "https://netlas.io/",
-      "note": "The read operation timed out"
+      "note": ""
     },
     {
       "id": "securitytrails",
@@ -997,10 +997,10 @@
     {
       "id": "receita-federal-cnpj-open-data",
       "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/dados-abertos/cadastros",
-      "status": "network-error",
-      "http_code": null,
+      "status": "automation-blocked",
+      "http_code": 403,
       "final_url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/dados-abertos/cadastros",
-      "note": "<urlopen error [Errno 104] Connection reset by peer>"
+      "note": "Forbidden"
     },
     {
       "id": "ibge",
