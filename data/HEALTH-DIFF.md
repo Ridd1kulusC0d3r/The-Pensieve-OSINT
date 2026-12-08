@@ -1,20 +1,19 @@
 # Tool/source health diff
 
-Generated: 2026-12-02T04:57:36.698030+00:00
+Generated: 2026-12-08T19:45:37.142817+00:00
 
 > Automated reachability is not analytical reliability. Anti-bot blocking and network errors require human interpretation.
 
 ## Current summary
 
-- **automation-blocked**: 14
+- **automation-blocked**: 16
 - **network-error**: 3
 - **not-found**: 1
-- **reachable**: 115
+- **reachable**: 113
 
 ## Changes since previous snapshot
 
-- CHANGED osint-framework: network-error → reachable
-- CHANGED inteltechniques-search-tools: network-error → reachable
-- CHANGED crtsh: reachable → network-error
-- CHANGED netlas: network-error → reachable
-- CHANGED receita-federal-cnpj-open-data: network-error → automation-blocked
+- CHANGED brave-search: reachable → automation-blocked
+- CHANGED viewdnsinfo: reachable → automation-blocked
+- CHANGED documentcloud: reachable → automation-blocked
+- CHANGED google-scholar: automation-blocked → reachable

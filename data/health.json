@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:57:36.698030+00:00",
+  "generated_at": "2026-12-08T19:45:37.142817+00:00",
   "meaning": "Best-effort automated reachability; not an analytical reliability score.",
   "records": [
     {
@@ -77,10 +77,10 @@
     {
       "id": "brave-search",
       "url": "https://search.brave.com/",
-      "status": "reachable",
-      "http_code": 200,
+      "status": "automation-blocked",
+      "http_code": 429,
       "final_url": "https://search.brave.com/",
-      "note": ""
+      "note": "Too Many Requests"
     },
     {
       "id": "duckduckgo",
@@ -317,10 +317,10 @@
     {
       "id": "viewdnsinfo",
       "url": "https://viewdns.info/",
-      "status": "reachable",
-      "http_code": 200,
+      "status": "automation-blocked",
+      "http_code": 403,
       "final_url": "https://viewdns.info/",
-      "note": ""
+      "note": "Forbidden"
     },
     {
       "id": "urlscanio",
@@ -510,7 +510,7 @@
       "id": "invid-verification-plugin",
       "url": "https://weverify.eu/verification-plugin/",
       "status": "reachable",
-      "http_code": 200,
+      "http_code": 202,
       "final_url": "https://weverify.eu/verification-plugin/",
       "note": ""
     },
@@ -765,10 +765,10 @@
     {
       "id": "documentcloud",
       "url": "https://www.documentcloud.org/",
-      "status": "reachable",
-      "http_code": 200,
-      "final_url": "https://www.documentcloud.org/home/",
-      "note": ""
+      "status": "automation-blocked",
+      "http_code": 403,
+      "final_url": "https://www.documentcloud.org/",
+      "note": "Forbidden"
     },
     {
       "id": "tabula",
@@ -789,10 +789,10 @@
     {
       "id": "google-scholar",
       "url": "https://scholar.google.com/",
-      "status": "automation-blocked",
-      "http_code": 403,
+      "status": "reachable",
+      "http_code": 200,
       "final_url": "https://scholar.google.com/",
-      "note": "Forbidden"
+      "note": ""
     },
     {
       "id": "openalex",
