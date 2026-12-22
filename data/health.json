@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:09:44.301050+00:00",
+  "generated_at": "2026-12-22T15:17:57.671388+00:00",
   "meaning": "Best-effort automated reachability; not an analytical reliability score.",
   "records": [
     {
@@ -213,10 +213,10 @@
     {
       "id": "epieos",
       "url": "https://epieos.com/",
-      "status": "network-error",
-      "http_code": null,
+      "status": "automation-blocked",
+      "http_code": 403,
       "final_url": "https://epieos.com/",
-      "note": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "note": "Forbidden"
     },
     {
       "id": "instaloader",
@@ -629,10 +629,10 @@
     {
       "id": "opentopography",
       "url": "https://opentopography.org/",
-      "status": "reachable",
-      "http_code": 200,
+      "status": "network-error",
+      "http_code": null,
       "final_url": "https://opentopography.org/",
-      "note": ""
+      "note": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
     },
     {
       "id": "opencorporates",
@@ -789,10 +789,10 @@
     {
       "id": "google-scholar",
       "url": "https://scholar.google.com/",
-      "status": "automation-blocked",
-      "http_code": 403,
+      "status": "reachable",
+      "http_code": 200,
       "final_url": "https://scholar.google.com/",
-      "note": "Forbidden"
+      "note": ""
     },
     {
       "id": "openalex",

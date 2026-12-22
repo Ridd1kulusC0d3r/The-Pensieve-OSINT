@@ -1,6 +1,6 @@
 # Tool/source health diff
 
-Generated: 2026-12-16T03:09:44.301050+00:00
+Generated: 2026-12-22T15:17:57.671388+00:00
 
 > Automated reachability is not analytical reliability. Anti-bot blocking and network errors require human interpretation.
 
@@ -13,8 +13,6 @@ Generated: 2026-12-16T03:09:44.301050+00:00
 
 ## Changes since previous snapshot
 
-- CHANGED brave-search: automation-blocked → reachable
-- CHANGED epieos: automation-blocked → network-error
-- CHANGED crtsh: network-error → reachable
-- CHANGED viewdnsinfo: automation-blocked → reachable
-- CHANGED google-scholar: reachable → automation-blocked
+- CHANGED epieos: network-error → automation-blocked
+- CHANGED opentopography: reachable → network-error
+- CHANGED google-scholar: automation-blocked → reachable
