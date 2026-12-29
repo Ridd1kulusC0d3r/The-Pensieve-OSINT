@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:17:57.671388+00:00",
+  "generated_at": "2026-12-29T15:57:36.926507+00:00",
   "meaning": "Best-effort automated reachability; not an analytical reliability score.",
   "records": [
     {
@@ -269,10 +269,10 @@
     {
       "id": "crtsh",
       "url": "https://crt.sh/",
-      "status": "reachable",
-      "http_code": 200,
+      "status": "network-error",
+      "http_code": null,
       "final_url": "https://crt.sh/",
-      "note": ""
+      "note": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "id": "censys",
@@ -629,10 +629,10 @@
     {
       "id": "opentopography",
       "url": "https://opentopography.org/",
-      "status": "network-error",
-      "http_code": null,
+      "status": "reachable",
+      "http_code": 200,
       "final_url": "https://opentopography.org/",
-      "note": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+      "note": ""
     },
     {
       "id": "opencorporates",
@@ -789,10 +789,10 @@
     {
       "id": "google-scholar",
       "url": "https://scholar.google.com/",
-      "status": "reachable",
-      "http_code": 200,
+      "status": "automation-blocked",
+      "http_code": 403,
       "final_url": "https://scholar.google.com/",
-      "note": ""
+      "note": "Forbidden"
     },
     {
       "id": "openalex",
@@ -813,18 +813,18 @@
     {
       "id": "crossref",
       "url": "https://search.crossref.org/",
-      "status": "reachable",
-      "http_code": 200,
+      "status": "http-error",
+      "http_code": 503,
       "final_url": "https://search.crossref.org/",
-      "note": ""
+      "note": "Service Unavailable"
     },
     {
       "id": "orcid",
       "url": "https://orcid.org/",
-      "status": "reachable",
-      "http_code": 200,
+      "status": "automation-blocked",
+      "http_code": 403,
       "final_url": "https://orcid.org/",
-      "note": ""
+      "note": "Forbidden"
     },
     {
       "id": "etherscan",
